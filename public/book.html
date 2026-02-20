@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Details | Glassbooks</title>
+    <link rel="stylesheet" href="/css/styles.css">
+</head>
+
+<body>
+    <nav class="glass">
+        <a href="/" class="logo">Glassbooks</a>
+        <div class="nav-links" id="nav-links"></div>
+    </nav>
+
+    <main>
+        <div id="book-container" class="glass book-details-container" style="display: none;">
+            <!-- Injected via JS -->
+        </div>
+        <div id="loading" class="text-center mt-2">Loading...</div>
+        <div id="error-msg" class="text-center error-msg mt-2" style="display:none;font-size:1.2rem;"></div>
+    </main>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/book.js"></script>
+</body>
+
+</html>
